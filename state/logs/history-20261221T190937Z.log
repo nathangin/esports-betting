@@ -1,0 +1,58 @@
+2026-12-21 19:09:38,871 INFO esalpha.history: KXVALORANTGAME: 4401 match markets
+2026-12-21 19:09:42,204 INFO esalpha.history: KXOWGAME: 1098 match markets
+2026-12-21 19:09:42,401 INFO esalpha.history: KXCODGAME: 736 match markets
+2026-12-21 19:09:46,217 INFO esalpha.history: KXDOTA2GAME: 5437 match markets
+2026-12-21 19:09:46,798 INFO esalpha.history: KXR6GAME: 1568 match markets
+2026-12-21 19:09:49,987 INFO esalpha.history: KXRLGAME: 302 match markets
+2026-12-21 19:10:02,100 INFO esalpha.history: KXCS2GAME: 20967 match markets
+2026-12-21 19:10:02,309 INFO esalpha.history: KXCSGOGAME: 206 match markets
+2026-12-21 19:10:09,484 INFO esalpha.history: KXLOLGAME: 6000 match markets
+2026-12-21 19:10:09,740 INFO esalpha.history: markets done (32s)
+2026-12-21 19:10:36,870 INFO esalpha.history: candles done (59s)
+{
+ "started": "2026-12-21T19:09:37.965739+00:00",
+ "args": {
+  "days": 14,
+  "hours_before": 6.0
+ },
+ "series": 150,
+ "markets": {
+  "rows": 39355,
+  "events": 19579,
+  "by_game": {
+   "cod": 368,
+   "cs2": 10112,
+   "dota2": 2541,
+   "lol": 2957,
+   "ow": 526,
+   "r6": 773,
+   "rl": 151,
+   "valorant": 2151
+  }
+ },
+ "matches": {
+  "rows": 19382,
+  "by_game": {
+   "cod": 368,
+   "cs2": 10111,
+   "dota2": 2374,
+   "lol": 2929,
+   "ow": 526,
+   "r6": 773,
+   "rl": 151,
+   "valorant": 2150
+  },
+  "first": "2026-02-20 21:00:00+00:00",
+  "last": "2026-12-22 16:00:00+00:00",
+  "decided": 18427
+ },
+ "candles": {
+  "rows": 3740352,
+  "events": 13550,
+  "fetched_now": 44,
+  "empty": 3
+ },
+ "finished": "2026-12-21T19:10:36.871013+00:00",
+ "http_calls": 103
+}
+0 errors

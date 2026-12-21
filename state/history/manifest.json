@@ -1,5 +1,5 @@
 {
- "started": "2026-12-20T15:17:37.682614+00:00",
+ "started": "2026-12-21T19:09:37.965739+00:00",
  "errors": [],
  "args": {
   "days": 14,
@@ -7,41 +7,41 @@
  },
  "series": 150,
  "markets": {
-  "rows": 39267,
-  "events": 19535,
+  "rows": 39355,
+  "events": 19579,
   "by_game": {
    "cod": 368,
-   "cs2": 10094,
-   "dota2": 2521,
+   "cs2": 10112,
+   "dota2": 2541,
    "lol": 2957,
    "ow": 526,
    "r6": 773,
    "rl": 151,
-   "valorant": 2145
+   "valorant": 2151
   }
  },
  "matches": {
-  "rows": 19338,
+  "rows": 19382,
   "by_game": {
    "cod": 368,
-   "cs2": 10093,
-   "dota2": 2354,
+   "cs2": 10111,
+   "dota2": 2374,
    "lol": 2929,
    "ow": 526,
    "r6": 773,
    "rl": 151,
-   "valorant": 2144
+   "valorant": 2150
   },
   "first": "2026-02-20 21:00:00+00:00",
   "last": "2026-12-22 16:00:00+00:00",
-  "decided": 18385
+  "decided": 18427
  },
  "candles": {
-  "rows": 3729661,
-  "events": 13509,
-  "fetched_now": 55,
+  "rows": 3740352,
+  "events": 13550,
+  "fetched_now": 44,
   "empty": 3
  },
- "finished": "2026-12-20T15:18:20.701723+00:00",
- "http_calls": 114
+ "finished": "2026-12-21T19:10:36.871013+00:00",
+ "http_calls": 103
 }
