@@ -1,6 +1,6 @@
 # Esports paper trading (fake money)
 
-Updated 2026-12-21 13:06 UTC. Model fitted 2026-12-14T01:05. Every bet below is simulated: the trader only reads Kalshi's public market data and never places orders.
+Updated 2026-12-21 21:42 UTC. Model fitted 2026-12-21T19:10. Every bet below is simulated: the trader only reads Kalshi's public market data and never places orders.
 
 ## Books
 
@@ -68,36 +68,36 @@ Prob is the book's probability that the backed team wins; Market is the market's
 
 ## Backtest on real Kalshi prices
 
-11527 settled matches from 2026-05-28 to 2026-12-13, decided 60 min before scheduled start at the quoted bid/ask, with Kalshi's taker fee. Ratings, the win model and the blend only ever use earlier matches (weekly walk-forward refits).
+11924 settled matches from 2026-05-28 to 2026-12-21, decided 60 min before scheduled start at the quoted bid/ask, with Kalshi's taker fee. Ratings, the win model and the blend only ever use earlier matches (weekly walk-forward refits).
 
 | Strategy | Bets | Staked | P&L | ROI | 95% range | Hit rate | Closing-line value | Max drawdown |
 |---|---:|---:|---:|---:|---|---:|---:|---:|
-| model + market blend | 28 | $522.85 | $53.15 | +10.2% | -25.6% to +52.7% | 64% | -0.9c | 8% |
-| model only | 2068 | $8,773.68 | -$991.68 | -11.3% | -19.4% to -3.0% | 32% | -0.6c | 99% |
-| always the favourite (1% flat) | 5831 | $18,714.38 | -$893.38 | -4.8% | -6.9% to -2.6% | 67% | -1.9c | 90% |
-| always the underdog (1% flat) | 3815 | $8,617.75 | -$988.75 | -11.5% | -17.6% to -5.3% | 31% | -1.3c | 99% |
+| model + market blend | 29 | $538.75 | $32.25 | +6.0% | -29.5% to +48.4% | 62% | -0.9c | 10% |
+| model only | 2085 | $9,014.20 | -$993.20 | -11.0% | -19.2% to -2.2% | 32% | -0.7c | 99% |
+| always the favourite (1% flat) | 5985 | $19,970.53 | -$903.53 | -4.5% | -6.5% to -2.5% | 67% | -1.9c | 91% |
+| always the underdog (1% flat) | 3822 | $8,321.11 | -$989.11 | -11.9% | -17.5% to -6.3% | 30% | -1.3c | 99% |
 
 Closing-line value: the market's probability at the scheduled start of the side bought, minus the price paid, averaged over bets. Around zero means the bets saw nothing the market did not price in by the start.
 
-Forecast quality on the same 11302 matches (lower is better):
+Forecast quality on the same 11699 matches (lower is better):
 
 | Forecast | Log loss | Brier | Picks the winner |
 |---|---:|---:|---:|
-| market | 0.5800 | 0.1989 | 68.5% |
-| model | 0.6611 | 0.2346 | 59.5% |
-| blend | 0.5799 | 0.1990 | - |
+| market | 0.5789 | 0.1985 | 68.5% |
+| model | 0.6613 | 0.2346 | 59.5% |
+| blend | 0.5787 | 0.1986 | - |
 
 Is the market's favourite priced right?
 
 | Market favourite at | Matches | Average price | Won |
 |---|---:|---:|---:|
-| (0.499, 0.55] | 1934 | 0.524 | 0.527 |
-| (0.55, 0.6] | 1932 | 0.577 | 0.551 |
-| (0.6, 0.65] | 1728 | 0.626 | 0.627 |
-| (0.65, 0.7] | 1512 | 0.676 | 0.696 |
-| (0.7, 0.75] | 1266 | 0.726 | 0.769 |
-| (0.75, 0.8] | 1069 | 0.776 | 0.800 |
-| (0.8, 0.85] | 873 | 0.826 | 0.828 |
-| (0.85, 0.9] | 653 | 0.876 | 0.894 |
-| (0.9, 1.0] | 560 | 0.932 | 0.959 |
+| (0.499, 0.55] | 1983 | 0.524 | 0.524 |
+| (0.55, 0.6] | 1985 | 0.577 | 0.549 |
+| (0.6, 0.65] | 1771 | 0.626 | 0.625 |
+| (0.65, 0.7] | 1560 | 0.676 | 0.696 |
+| (0.7, 0.75] | 1318 | 0.726 | 0.769 |
+| (0.75, 0.8] | 1119 | 0.776 | 0.795 |
+| (0.8, 0.85] | 907 | 0.826 | 0.828 |
+| (0.85, 0.9] | 686 | 0.876 | 0.897 |
+| (0.9, 1.0] | 595 | 0.932 | 0.961 |
 
