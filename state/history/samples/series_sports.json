@@ -2801,7 +2801,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic",
     "frequency": "custom",
-    "last_updated_ts": "2026-12-24T06:02:50.964223Z",
+    "last_updated_ts": "2026-12-24T18:47:03.349307Z",
     "settlement_sources": [
      {
       "name": "Chess.com",
@@ -2841,7 +2841,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic",
     "frequency": "custom",
-    "last_updated_ts": "2026-12-24T06:02:50.011525Z",
+    "last_updated_ts": "2026-12-24T18:47:02.429446Z",
     "settlement_sources": [
      {
       "name": "Chess.com",
@@ -2921,7 +2921,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic",
     "frequency": "custom",
-    "last_updated_ts": "2026-12-24T06:02:51.211799Z",
+    "last_updated_ts": "2026-12-24T18:47:03.560261Z",
     "settlement_sources": [
      {
       "name": "Chess.com",

@@ -26,9 +26,9 @@
     "occurrence_datetime": "2026-12-23T19:00:00Z",
     "open_interest_fp": "8409.57",
     "open_time": "2026-12-23T04:30:00Z",
-    "previous_price_dollars": "0.6900",
-    "previous_yes_ask_dollars": "0.7300",
-    "previous_yes_bid_dollars": "0.7000",
+    "previous_price_dollars": "0.9900",
+    "previous_yes_ask_dollars": "1.0000",
+    "previous_yes_bid_dollars": "0.0000",
     "price_level_structure": "linear_cent",
     "price_ranges": [
      {
@@ -49,7 +49,7 @@
     "ticker": "KXVALORANTGAME-26DEC231000MISATT-TT",
     "title": "Trigon Titans wins",
     "updated_time": "2026-12-23T17:42:48.896894Z",
-    "volume_24h_fp": "7979.76",
+    "volume_24h_fp": "0.00",
     "volume_fp": "13006.83",
     "yes_ask_dollars": "1.0000",
     "yes_ask_size_fp": "0.00",
@@ -79,9 +79,9 @@
     "occurrence_datetime": "2026-12-23T19:00:00Z",
     "open_interest_fp": "8163.00",
     "open_time": "2026-12-23T04:30:00Z",
-    "previous_price_dollars": "0.3000",
-    "previous_yes_ask_dollars": "0.3000",
-    "previous_yes_bid_dollars": "0.2500",
+    "previous_price_dollars": "0.0100",
+    "previous_yes_ask_dollars": "1.0000",
+    "previous_yes_bid_dollars": "0.0000",
     "price_level_structure": "linear_cent",
     "price_ranges": [
      {
@@ -102,7 +102,7 @@
     "ticker": "KXVALORANTGAME-26DEC231000MISATT-MISA",
     "title": "Misa Esports wins",
     "updated_time": "2026-12-23T17:42:48.896894Z",
-    "volume_24h_fp": "7106.21",
+    "volume_24h_fp": "0.00",
     "volume_fp": "11015.41",
     "yes_ask_dollars": "1.0000",
     "yes_ask_size_fp": "0.00",
@@ -3590,5 +3590,5 @@
     ],
     "result": "yes",
     "rules_primary": "If BBL Esports wins the TESFED Turkish Cup 2026: Eternal Fire vs. BBL Esports Valorant match originally scheduled for Dec 15, 2026 at 1:30 PM EST, then the market resolves to Yes.",
-    "rules_secondary": "The following market refers to the full match in t
+    "rules_secondary": "The following market refers to the full match in the TES
 ... (truncated)
