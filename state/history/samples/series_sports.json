@@ -130,7 +130,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic_with_maker_fees",
     "frequency": "annual",
-    "last_updated_ts": "2026-12-21T21:54:33.347572Z",
+    "last_updated_ts": "2026-12-26T20:22:55.154705Z",
     "settlement_sources": [
      {
       "name": "The Wall Street Journal",
@@ -214,7 +214,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic",
     "frequency": "one_off",
-    "last_updated_ts": "2026-12-21T21:54:33.142917Z",
+    "last_updated_ts": "2026-12-26T20:22:54.946173Z",
     "settlement_sources": [
      {
       "name": "The Wall Street Journal",
@@ -258,7 +258,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic",
     "frequency": "custom",
-    "last_updated_ts": "2026-12-21T21:54:34.361724Z",
+    "last_updated_ts": "2026-12-26T20:22:56.412224Z",
     "settlement_sources": [
      {
       "name": "ESPN",
@@ -302,7 +302,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic",
     "frequency": "custom",
-    "last_updated_ts": "2026-12-21T21:54:33.827759Z",
+    "last_updated_ts": "2026-12-26T20:22:55.75552Z",
     "settlement_sources": [
      {
       "name": "ESPN",
@@ -338,7 +338,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic",
     "frequency": "custom",
-    "last_updated_ts": "2026-12-21T21:54:33.571989Z",
+    "last_updated_ts": "2026-12-26T20:22:55.437166Z",
     "settlement_sources": [
      {
       "name": "WTGL",
@@ -458,7 +458,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic",
     "frequency": "custom",
-    "last_updated_ts": "2026-12-15T20:39:20.898049Z",
+    "last_updated_ts": "2026-12-27T15:01:08.662129Z",
     "settlement_sources": [
      {
       "name": "WTA",
@@ -742,7 +742,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic_with_maker_fees",
     "frequency": "custom",
-    "last_updated_ts": "2026-12-16T13:38:53.015883Z",
+    "last_updated_ts": "2026-12-26T19:32:51.958874Z",
     "settlement_sources": [
      {
       "name": "WTA",
@@ -1062,7 +1062,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic",
     "frequency": "annual",
-    "last_updated_ts": "2026-12-21T21:54:33.930122Z",
+    "last_updated_ts": "2026-12-26T20:22:55.88608Z",
     "settlement_sources": [
      {
       "name": "The Wall Street Journal",
@@ -1142,7 +1142,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic",
     "frequency": "custom",
-    "last_updated_ts": "2026-12-16T13:38:53.266523Z",
+    "last_updated_ts": "2026-12-26T19:32:51.862658Z",
     "settlement_sources": [
      {
       "name": "WTA",
@@ -1254,7 +1254,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic",
     "frequency": "one_off",
-    "last_updated_ts": "2026-12-15T20:39:20.867757Z",
+    "last_updated_ts": "2026-12-27T15:01:08.644641Z",
     "settlement_sources": [
      {
       "name": "WTA",
@@ -1286,7 +1286,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic",
     "frequency": "custom",
-    "last_updated_ts": "2026-12-16T13:38:52.957859Z",
+    "last_updated_ts": "2026-12-26T19:32:51.855065Z",
     "settlement_sources": [
      {
       "name": "WTA",
@@ -1318,7 +1318,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic",
     "frequency": "custom",
-    "last_updated_ts": "2026-12-21T21:54:33.869782Z",
+    "last_updated_ts": "2026-12-26T20:22:55.805785Z",
     "settlement_sources": [
      {
       "name": "ESPN",
@@ -1514,7 +1514,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic",
     "frequency": "custom",
-    "last_updated_ts": "2026-12-21T21:54:33.515613Z",
+    "last_updated_ts": "2026-12-26T20:22:55.374439Z",
     "settlement_sources": [
      {
       "name": "ESPN",
@@ -2182,7 +2182,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic",
     "frequency": "custom",
-    "last_updated_ts": "2026-12-21T21:54:32.990178Z",
+    "last_updated_ts": "2026-12-26T20:22:54.543815Z",
     "settlement_sources": [
      {
       "name": "ESPN",
@@ -2215,7 +2215,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic",
     "frequency": "one_off",
-    "last_updated_ts": "2026-12-21T21:54:33.777199Z",
+    "last_updated_ts": "2026-12-26T20:22:55.699314Z",
     "settlement_sources": [
      {
       "name": "The Wall Street Journal",
@@ -3706,7 +3706,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic",
     "frequency": "custom",
-    "last_updated_ts": "2026-12-21T21:54:34.30702Z",
+    "last_updated_ts": "2026-12-26T20:22:56.338799Z",
     "settlement_sources": [
      {
       "name": "the Winter Olympics 2026",
@@ -4093,5 +4093,5 @@
     ],
     "category": "Sports",
     "contract_terms_url": "https://assets.kalshi.com/contract_terms/WNBAACHIEVEMENTS.pdf",
-    "contract_url": "https://assets.kalshi.com/regul
+    "contract_url": "https://assets.kalshi.com/regula
 ... (truncated)
