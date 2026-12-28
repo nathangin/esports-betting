@@ -130,7 +130,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic_with_maker_fees",
     "frequency": "annual",
-    "last_updated_ts": "2026-12-26T20:22:55.154705Z",
+    "last_updated_ts": "2026-12-27T18:32:20.770614Z",
     "settlement_sources": [
      {
       "name": "The Wall Street Journal",
@@ -214,7 +214,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic",
     "frequency": "one_off",
-    "last_updated_ts": "2026-12-26T20:22:54.946173Z",
+    "last_updated_ts": "2026-12-27T18:32:20.560715Z",
     "settlement_sources": [
      {
       "name": "The Wall Street Journal",
@@ -258,7 +258,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic",
     "frequency": "custom",
-    "last_updated_ts": "2026-12-26T20:22:56.412224Z",
+    "last_updated_ts": "2026-12-27T18:32:21.946688Z",
     "settlement_sources": [
      {
       "name": "ESPN",
@@ -302,7 +302,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic",
     "frequency": "custom",
-    "last_updated_ts": "2026-12-26T20:22:55.75552Z",
+    "last_updated_ts": "2026-12-27T18:32:21.31766Z",
     "settlement_sources": [
      {
       "name": "ESPN",
@@ -338,7 +338,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic",
     "frequency": "custom",
-    "last_updated_ts": "2026-12-26T20:22:55.437166Z",
+    "last_updated_ts": "2026-12-27T18:32:21.013818Z",
     "settlement_sources": [
      {
       "name": "WTGL",
@@ -1062,7 +1062,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic",
     "frequency": "annual",
-    "last_updated_ts": "2026-12-26T20:22:55.88608Z",
+    "last_updated_ts": "2026-12-27T18:32:21.442691Z",
     "settlement_sources": [
      {
       "name": "The Wall Street Journal",
@@ -1318,7 +1318,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic",
     "frequency": "custom",
-    "last_updated_ts": "2026-12-26T20:22:55.805785Z",
+    "last_updated_ts": "2026-12-27T18:32:21.368181Z",
     "settlement_sources": [
      {
       "name": "ESPN",
@@ -1514,7 +1514,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic",
     "frequency": "custom",
-    "last_updated_ts": "2026-12-26T20:22:55.374439Z",
+    "last_updated_ts": "2026-12-27T19:06:29.879647Z",
     "settlement_sources": [
      {
       "name": "ESPN",
@@ -1533,7 +1533,7 @@
      "Tennis"
     ],
     "ticker": "KXWTA",
-    "title": "Women's Tournament Winner"
+    "title": "WTA Tournament Winner"
    },
    {
     "additional_prohibitions": [
@@ -1822,7 +1822,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic",
     "frequency": "custom",
-    "last_updated_ts": "2026-12-14T16:27:33.903816Z",
+    "last_updated_ts": "2026-12-28T18:56:54.287755Z",
     "settlement_sources": [
      {
       "name": "EuroBasket",
@@ -2182,7 +2182,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic",
     "frequency": "custom",
-    "last_updated_ts": "2026-12-26T20:22:54.543815Z",
+    "last_updated_ts": "2026-12-27T18:32:20.377751Z",
     "settlement_sources": [
      {
       "name": "ESPN",
@@ -2215,7 +2215,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic",
     "frequency": "one_off",
-    "last_updated_ts": "2026-12-26T20:22:55.699314Z",
+    "last_updated_ts": "2026-12-27T18:32:21.253708Z",
     "settlement_sources": [
      {
       "name": "The Wall Street Journal",
@@ -2801,7 +2801,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic",
     "frequency": "custom",
-    "last_updated_ts": "2026-12-24T18:47:03.349307Z",
+    "last_updated_ts": "2026-12-28T19:33:08.796114Z",
     "settlement_sources": [
      {
       "name": "Chess.com",
@@ -2841,7 +2841,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic",
     "frequency": "custom",
-    "last_updated_ts": "2026-12-24T18:47:02.429446Z",
+    "last_updated_ts": "2026-12-28T19:33:07.679019Z",
     "settlement_sources": [
      {
       "name": "Chess.com",
@@ -2921,7 +2921,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic",
     "frequency": "custom",
-    "last_updated_ts": "2026-12-24T18:47:03.560261Z",
+    "last_updated_ts": "2026-12-28T19:33:09.014649Z",
     "settlement_sources": [
      {
       "name": "Chess.com",
@@ -3706,7 +3706,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic",
     "frequency": "custom",
-    "last_updated_ts": "2026-12-26T20:22:56.338799Z",
+    "last_updated_ts": "2026-12-27T18:32:21.885813Z",
     "settlement_sources": [
      {
       "name": "the Winter Olympics 2026",
@@ -4058,7 +4058,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic",
     "frequency": "custom",
-    "last_updated_ts": "2026-12-16T17:31:13.773323Z",
+    "last_updated_ts": "2026-12-28T18:56:54.223514Z",
     "settlement_sources": [
      {
       "name": "Sofascore",
@@ -4093,5 +4093,5 @@
     ],
     "category": "Sports",
     "contract_terms_url": "https://assets.kalshi.com/contract_terms/WNBAACHIEVEMENTS.pdf",
-    "contract_url": "https://assets.kalshi.com/regula
+    "contract_url": "https://assets.kalshi.com/regulator
 ... (truncated)

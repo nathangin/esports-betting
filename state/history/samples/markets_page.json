@@ -26,9 +26,9 @@
     "occurrence_datetime": "2026-12-27T15:30:00Z",
     "open_interest_fp": "36472.90",
     "open_time": "2026-12-24T00:05:00Z",
-    "previous_price_dollars": "0.7500",
-    "previous_yes_ask_dollars": "0.7300",
-    "previous_yes_bid_dollars": "0.7200",
+    "previous_price_dollars": "0.9900",
+    "previous_yes_ask_dollars": "1.0000",
+    "previous_yes_bid_dollars": "0.0000",
     "price_level_structure": "linear_cent",
     "price_ranges": [
      {
@@ -49,7 +49,7 @@
     "ticker": "KXVALORANTGAME-26DEC270630EFFUT-FUT",
     "title": "FUT Esports wins",
     "updated_time": "2026-12-27T15:42:42.054551Z",
-    "volume_24h_fp": "50238.81",
+    "volume_24h_fp": "0.00",
     "volume_fp": "51794.60",
     "yes_ask_dollars": "1.0000",
     "yes_ask_size_fp": "0.00",
@@ -79,9 +79,9 @@
     "occurrence_datetime": "2026-12-27T15:30:00Z",
     "open_interest_fp": "18746.62",
     "open_time": "2026-12-24T00:05:00Z",
-    "previous_price_dollars": "0.2900",
-    "previous_yes_ask_dollars": "0.2900",
-    "previous_yes_bid_dollars": "0.2600",
+    "previous_price_dollars": "0.0100",
+    "previous_yes_ask_dollars": "1.0000",
+    "previous_yes_bid_dollars": "0.0000",
     "price_level_structure": "linear_cent",
     "price_ranges": [
      {
@@ -102,7 +102,7 @@
     "ticker": "KXVALORANTGAME-26DEC270630EFFUT-EF",
     "title": "Eternal Fire wins",
     "updated_time": "2026-12-27T15:42:42.054551Z",
-    "volume_24h_fp": "25952.33",
+    "volume_24h_fp": "0.00",
     "volume_fp": "26639.69",
     "yes_ask_dollars": "1.0000",
     "yes_ask_size_fp": "0.00",
@@ -132,9 +132,9 @@
     "occurrence_datetime": "2026-12-26T20:00:00Z",
     "open_interest_fp": "29826.72",
     "open_time": "2026-12-23T20:16:00Z",
-    "previous_price_dollars": "0.3400",
-    "previous_yes_ask_dollars": "0.3400",
-    "previous_yes_bid_dollars": "0.3100",
+    "previous_price_dollars": "0.9900",
+    "previous_yes_ask_dollars": "1.0000",
+    "previous_yes_bid_dollars": "0.0000",
     "price_level_structure": "linear_cent",
     "price_ranges": [
      {
@@ -155,7 +155,7 @@
     "ticker": "KXVALORANTGAME-26DEC261100TTPCFIC-TT",
     "title": "Trigon Titans wins",
     "updated_time": "2026-12-26T19:52:52.062992Z",
-    "volume_24h_fp": "62564.73",
+    "volume_24h_fp": "0.00",
     "volume_fp": "63940.89",
     "yes_ask_dollars": "1.0000",
     "yes_ask_size_fp": "0.00",
@@ -185,9 +185,9 @@
     "occurrence_datetime": "2026-12-26T20:00:00Z",
     "open_interest_fp": "24103.99",
     "open_time": "2026-12-23T20:16:00Z",
-    "previous_price_dollars": "0.6700",
-    "previous_yes_ask_dollars": "0.6700",
-    "previous_yes_bid_dollars": "0.6400",
+    "previous_price_dollars": "0.0100",
+    "previous_yes_ask_dollars": "1.0000",
+    "previous_yes_bid_dollars": "0.0000",
     "price_level_structure": "linear_cent",
     "price_ranges": [
      {
@@ -208,7 +208,7 @@
     "ticker": "KXVALORANTGAME-26DEC261100TTPCFIC-PCFIC",
     "title": "Pcific Esports wins",
     "updated_time": "2026-12-26T19:52:52.062992Z",
-    "volume_24h_fp": "37381.97",
+    "volume_24h_fp": "0.00",
     "volume_fp": "40504.77",
     "yes_ask_dollars": "1.0000",
     "yes_ask_size_fp": "0.00",
@@ -3589,5 +3589,5 @@
      }
     ],
     "result": "no",
-    "rules_primary": "If Nongshim RedForce wins the Gwangju Esports Series 2026: Rex 
+    "rules_primary": "If Nongshim RedForce wins the Gwangju Esports Series 2026: Rex Regum Qeon vs. N
 ... (truncated)
