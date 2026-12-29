@@ -1822,7 +1822,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic",
     "frequency": "custom",
-    "last_updated_ts": "2026-12-28T18:56:54.287755Z",
+    "last_updated_ts": "2026-12-28T20:59:17.841468Z",
     "settlement_sources": [
      {
       "name": "EuroBasket",
@@ -4058,7 +4058,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic",
     "frequency": "custom",
-    "last_updated_ts": "2026-12-28T18:56:54.223514Z",
+    "last_updated_ts": "2026-12-28T20:59:17.787084Z",
     "settlement_sources": [
      {
       "name": "Sofascore",
