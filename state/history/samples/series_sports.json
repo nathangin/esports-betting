@@ -458,7 +458,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic",
     "frequency": "custom",
-    "last_updated_ts": "2026-12-27T15:01:08.662129Z",
+    "last_updated_ts": "2026-12-29T17:50:40.273262Z",
     "settlement_sources": [
      {
       "name": "WTA",
@@ -1254,7 +1254,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic",
     "frequency": "one_off",
-    "last_updated_ts": "2026-12-27T15:01:08.644641Z",
+    "last_updated_ts": "2026-12-29T17:50:40.253653Z",
     "settlement_sources": [
      {
       "name": "WTA",
@@ -2801,7 +2801,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic",
     "frequency": "custom",
-    "last_updated_ts": "2026-12-28T19:33:08.796114Z",
+    "last_updated_ts": "2026-12-29T23:37:42.142598Z",
     "settlement_sources": [
      {
       "name": "Chess.com",
@@ -2841,7 +2841,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic",
     "frequency": "custom",
-    "last_updated_ts": "2026-12-28T19:33:07.679019Z",
+    "last_updated_ts": "2026-12-29T23:37:41.158526Z",
     "settlement_sources": [
      {
       "name": "Chess.com",
@@ -2921,7 +2921,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic",
     "frequency": "custom",
-    "last_updated_ts": "2026-12-28T19:33:09.014649Z",
+    "last_updated_ts": "2026-12-29T23:37:42.371958Z",
     "settlement_sources": [
      {
       "name": "Chess.com",
