@@ -906,7 +906,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic",
     "frequency": "custom",
-    "last_updated_ts": "2026-11-18T22:05:47.027372Z",
+    "last_updated_ts": "2026-12-30T22:11:30.150847Z",
     "settlement_sources": [
      {
       "name": "WTA",
@@ -2801,7 +2801,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic",
     "frequency": "custom",
-    "last_updated_ts": "2026-12-29T23:37:42.142598Z",
+    "last_updated_ts": "2026-12-30T20:19:29.544887Z",
     "settlement_sources": [
      {
       "name": "Chess.com",
@@ -2841,7 +2841,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic",
     "frequency": "custom",
-    "last_updated_ts": "2026-12-29T23:37:41.158526Z",
+    "last_updated_ts": "2026-12-30T20:19:28.648618Z",
     "settlement_sources": [
      {
       "name": "Chess.com",
@@ -2921,7 +2921,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic",
     "frequency": "custom",
-    "last_updated_ts": "2026-12-29T23:37:42.371958Z",
+    "last_updated_ts": "2026-12-30T20:19:29.757884Z",
     "settlement_sources": [
      {
       "name": "Chess.com",
@@ -3272,7 +3272,7 @@
     "fee_multiplier": 1,
     "fee_type": "quadratic",
     "frequency": "custom",
-    "last_updated_ts": "2026-11-19T22:50:39.390489Z",
+    "last_updated_ts": "2026-12-30T23:28:30.96711Z",
     "settlement_sources": [
      {
       "name": "ESPN",
@@ -4093,5 +4093,5 @@
     ],
     "category": "Sports",
     "contract_terms_url": "https://assets.kalshi.com/contract_terms/WNBAACHIEVEMENTS.pdf",
-    "contract_url": "https://assets.kalshi.com/regulator
+    "contract_url": "https://assets.kalshi.com/regulatory
 ... (truncated)
