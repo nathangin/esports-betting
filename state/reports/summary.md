@@ -1,6 +1,6 @@
 # Esports paper trading (fake money)
 
-Updated 2027-01-01 01:51 UTC. Model fitted 2026-12-28T20:09. Every bet below is simulated: the trader only reads Kalshi's public market data and never places orders.
+Updated 2027-01-01 09:38 UTC. Model fitted 2026-12-28T20:09. Every bet below is simulated: the trader only reads Kalshi's public market data and never places orders.
 
 ## Books
 
